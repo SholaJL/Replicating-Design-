@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: auto;
+}
+
+#navlinks{
+    list-style-type: none;
+}
+
+#navlinks a{
+    text-decoration: none;
+    display: inline-block;
+
+}
+
+#navlinks li{
+    float: left;
+    padding: 15px;
+}
+
+
+#navbar{
+    background-color: antiquewhite;
+}
+
+
+
+
+.bgImg{
+    background-image: url(cat\ 1.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 500px;
+    width:100%;
+    position: relative;
+    margin: 0 auto;
+}
+
+
+#bgImgTxt{
+    position: absolute;
+    text-align: center;
+    background-color: grey;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+}
+
+
+.Section1{
+    display: flex;
+    width: 80%;
+    height: 300px;
+    margin: auto;
+
+
+}
+
+#Columns{
+    float: left;
+    padding: 20px;
+}
+
+#Columns button{
+    float: right;
+}
+
+
+.Section2{
+    text-align: center;
+    margin: auto;
+    padding: 20px;
+}
+
+.Container{
+    float: left;
+    background-color: grey;
+    width: 40%;
+    margin: 0 4%;
+    padding-bottom: 20px;
+}
+
+.Section3{
+    margin: auto;
+    margin-left: 65px;;
+}
+
+.Container img{
+    width: 100%;
+}
+
+#P1{
+    float:left;
+    width:40%;
+    padding: 20px;
+}
+
+#P1 img{
+    height:450px;
+    width: 100%;
+}
+
+#P2{
+    float: left;
+    width: 50%;
+    padding: 20px;
+}
+
+#P2 img{
+    height: 145px;
+    width:100%;
+}
+
+.ContactUs{
+    text-align: left;
+    margin: auto;
+    padding: 20px;
+    margin-left: 70px;
+}
+
+#ContactForm{
+    float: left;
+    padding:40px;
+}
+
+#ContactForm label{
+    position: absolute;
+    text-align: left;
+    padding:3px;
+}
+
+#ContactUsTxt{
+    padding-left: 40px;
+}
+
+
+
+
